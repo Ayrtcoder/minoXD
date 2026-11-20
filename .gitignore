@@ -1,0 +1,26 @@
+# Datos del servidor: base de datos SQLite y fotos (no se suben)
+server/datos/
+
+# Dart / Flutter
+.dart_tool/
+.packages
+build/
+pubspec_overrides.yaml
+*.iml
+.idea/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android
+app/android/.gradle/
+app/android/local.properties
+app/android/app/debug/
+app/android/app/release/
+*.jks
+*.keystore
+key.properties
+
+# Sistema
+.DS_Store
+Thumbs.db
+coverage/
