@@ -1,0 +1,10 @@
+name: mino_workspace
+description: Workspace que une los paquetes de Mino (shared, server, app).
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+
+workspace:
+  - shared
+  - server

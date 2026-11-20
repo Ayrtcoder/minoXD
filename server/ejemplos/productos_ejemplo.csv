@@ -1,0 +1,9 @@
+codigo;nombre;categoria;unidad;precio_compra;precio_venta;stock_inicial;fecha_vencimiento;stock_minimo
+7759999000011;Galleta Integral Avena 6 und;Snacks y golosinas;paquete;2,60;3,50;24;15/06/2027;6
+7759999000028;Néctar de mango 1 L;Bebidas;unidad;3,20;4,50;12;30/03/2027;6
+7759999000035;Arroz extra Señorial 1 kg;Abarrotes;unidad;3,90;5,20;30;20/11/2027;10
+7759999000042;Yogurt natural 500 g;Lácteos;unidad;3,40;4,80;10;05/12/2026;4
+7759999000059;Detergente en polvo Floral 500 g;Limpieza;unidad;4,10;5,90;15;;5
+;Camote morado;Frutas y verduras;kg;1,80;2,90;8,5;30/11/2026;3
+;Pan integral;Panadería;unidad;0,30;0,50;40;22/11/2026;20
+7759999000066;Agua de mesa 3 L;Bebidas;unidad;2,10;3,50;18;;6

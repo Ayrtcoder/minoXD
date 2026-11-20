@@ -1,0 +1,8 @@
+codigo;nombre;categoria;unidad;precio_compra;precio_venta;stock_inicial;fecha_vencimiento;stock_minimo
+7759999100010;Fideo cabello de ángel 250 g;Abarrotes;unidad;1,20;1,80;20;10/08/2027;6
+7759999100010;Fideo tornillo 250 g;Abarrotes;unidad;1,20;1,80;20;10/08/2027;6
+7759999100027;Gaseosa limón 500 ml;Bebidas;unidad;;2,00;24;01/05/2027;12
+7759999100034;Leche fresca 1 L;Lácteos;botella;3,50;4,90;10;30/11/2026;4
+7759999100041;Lavavajilla líquido 500 ml;Limpieza;unidad;3,80;5,50;2,5;;3
+7759999100058;Mermelada de fresa 300 g;Abarrotes;unidad;4,20;6,00;12;31/02/2027;4
+;Choclo desgranado;Frutas y verduras;kg;3,00;4,50;5;25/11/2026;2
