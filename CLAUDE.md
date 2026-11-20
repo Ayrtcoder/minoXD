@@ -38,7 +38,9 @@ app/           Flutter (Android, mínimo API 26)
 
 ## Stack
 
-- App: Flutter, Riverpod (estado), dio (HTTP), bonsoir (mDNS), mobile_scanner (cámara).
+- App: Flutter, Riverpod 3 (estado), dio (HTTP), bonsoir (mDNS), mobile_scanner (cámara),
+  shared_preferences, image_picker, file_picker. En esta versión de Flutter, Material se
+  importa con `package:material_ui/material_ui.dart`.
 - Servidor: Dart, shelf + shelf_router, sqlite3, bcrypt para PIN, JWT para sesiones.
 - drift, connectivity_plus y flutter_local_notifications llegan en fases posteriores.
 
@@ -77,8 +79,11 @@ cd server && dart test                # pruebas del servidor
 cd shared && dart test
 cd app && flutter run                 # emulador o celular
 cd app && flutter test
-dart analyze                          # debe quedar sin errores
+dart analyze                          # debe quedar sin errores (en app: flutter analyze)
 ```
+
+Las pruebas de `app/test/cliente_api_test.dart` levantan un servidor real en memoria
+(`mino_server` es dependencia de desarrollo de la app). En pruebas de widgets no hay red.
 
 ## Forma de trabajar
 
